@@ -1,0 +1,344 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5A0716AC2FBA80900085E3D4 /* libsfml-graphics.3.1.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 5A12B8092FBA3FD7006238B8 /* libsfml-graphics.3.1.0.dylib */; };
+		5A0716AD2FBA80A70085E3D4 /* libsfml-system.3.1.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 5A12B80B2FBA3FE8006238B8 /* libsfml-system.3.1.0.dylib */; };
+		5A0716AE2FBA80B50085E3D4 /* libsfml-window.3.1.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 5A12B80D2FBA3FF9006238B8 /* libsfml-window.3.1.0.dylib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		5AC45A482FB8206E00BBC124 /* Embed Libraries */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Libraries";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		5A12B8092FBA3FD7006238B8 /* libsfml-graphics.3.1.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-graphics.3.1.0.dylib"; path = "../SFML-3.1.0/lib/libsfml-graphics.3.1.0.dylib"; sourceTree = "<group>"; };
+		5A12B80B2FBA3FE8006238B8 /* libsfml-system.3.1.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-system.3.1.0.dylib"; path = "../SFML-3.1.0/lib/libsfml-system.3.1.0.dylib"; sourceTree = "<group>"; };
+		5A12B80D2FBA3FF9006238B8 /* libsfml-window.3.1.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-window.3.1.0.dylib"; path = "../SFML-3.1.0/lib/libsfml-window.3.1.0.dylib"; sourceTree = "<group>"; };
+		5A1C972A2FBAB88800BAB487 /* 04B_19__.TTF */ = {isa = PBXFileReference; lastKnownFileType = file; path = 04B_19__.TTF; sourceTree = "<group>"; };
+		5A1C972B2FBAB88800BAB487 /* about.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = about.gif; sourceTree = "<group>"; };
+		5A1C972D2FBAB88800BAB487 /* background.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = background.jpg; sourceTree = "<group>"; };
+		5A1C972E2FBAB88800BAB487 /* bird.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = bird.png; sourceTree = "<group>"; };
+		5A1C972F2FBAB88800BAB487 /* bottome_pipe.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = bottome_pipe.png; sourceTree = "<group>"; };
+		5A1C97302FBAB88800BAB487 /* death_screen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = death_screen.png; sourceTree = "<group>"; };
+		5A1C97312FBAB88800BAB487 /* pipe.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pipe.png; sourceTree = "<group>"; };
+		5ACF71F52FB2C95B00D81116 /* flappy_bird */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = flappy_bird; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5ACF71F72FB2C95B00D81116 /* flappy_bird */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = flappy_bird;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5ACF71F22FB2C95B00D81116 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A0716AE2FBA80B50085E3D4 /* libsfml-window.3.1.0.dylib in Frameworks */,
+				5A0716AD2FBA80A70085E3D4 /* libsfml-system.3.1.0.dylib in Frameworks */,
+				5A0716AC2FBA80900085E3D4 /* libsfml-graphics.3.1.0.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5A1C972C2FBAB88800BAB487 /* flappy_font */ = {
+			isa = PBXGroup;
+			children = (
+				5A1C972A2FBAB88800BAB487 /* 04B_19__.TTF */,
+				5A1C972B2FBAB88800BAB487 /* about.gif */,
+			);
+			path = flappy_font;
+			sourceTree = "<group>";
+		};
+		5A1C97322FBAB88800BAB487 /* flappy_bird_assests */ = {
+			isa = PBXGroup;
+			children = (
+				5A1C972C2FBAB88800BAB487 /* flappy_font */,
+				5A1C972D2FBAB88800BAB487 /* background.jpg */,
+				5A1C972E2FBAB88800BAB487 /* bird.png */,
+				5A1C972F2FBAB88800BAB487 /* bottome_pipe.png */,
+				5A1C97302FBAB88800BAB487 /* death_screen.png */,
+				5A1C97312FBAB88800BAB487 /* pipe.png */,
+			);
+			path = flappy_bird_assests;
+			sourceTree = "<group>";
+		};
+		5ACF71EC2FB2C95B00D81116 = {
+			isa = PBXGroup;
+			children = (
+				5A1C97322FBAB88800BAB487 /* flappy_bird_assests */,
+				5ACF71F72FB2C95B00D81116 /* flappy_bird */,
+				5ACF71FF2FB2C9F800D81116 /* Frameworks */,
+				5ACF71F62FB2C95B00D81116 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5ACF71F62FB2C95B00D81116 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5ACF71F52FB2C95B00D81116 /* flappy_bird */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5ACF71FF2FB2C9F800D81116 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5A12B80D2FBA3FF9006238B8 /* libsfml-window.3.1.0.dylib */,
+				5A12B80B2FBA3FE8006238B8 /* libsfml-system.3.1.0.dylib */,
+				5A12B8092FBA3FD7006238B8 /* libsfml-graphics.3.1.0.dylib */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5ACF71F42FB2C95B00D81116 /* flappy_bird */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5ACF71FC2FB2C95B00D81116 /* Build configuration list for PBXNativeTarget "flappy_bird" */;
+			buildPhases = (
+				5ACF71F12FB2C95B00D81116 /* Sources */,
+				5ACF71F22FB2C95B00D81116 /* Frameworks */,
+				5AC45A482FB8206E00BBC124 /* Embed Libraries */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5ACF71F72FB2C95B00D81116 /* flappy_bird */,
+			);
+			name = flappy_bird;
+			packageProductDependencies = (
+			);
+			productName = flappy_bird;
+			productReference = 5ACF71F52FB2C95B00D81116 /* flappy_bird */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5ACF71ED2FB2C95B00D81116 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					5ACF71F42FB2C95B00D81116 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+				};
+			};
+			buildConfigurationList = 5ACF71F02FB2C95B00D81116 /* Build configuration list for PBXProject "flappy_bird" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5ACF71EC2FB2C95B00D81116;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5ACF71F62FB2C95B00D81116 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5ACF71F42FB2C95B00D81116 /* flappy_bird */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5ACF71F12FB2C95B00D81116 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5ACF71FA2FB2C95B00D81116 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		5ACF71FB2FB2C95B00D81116 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		5ACF71FD2FB2C95B00D81116 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/../SFML-3.1.0/include";
+				LD_RUNPATH_SEARCH_PATHS = "$(PROJECT_DIR)/../SFML-3.1.0/lib";
+				LIBRARY_SEARCH_PATHS = "$(PROJECT_DIR)/../SFML-3.1.0/lib";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		5ACF71FE2FB2C95B00D81116 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/../SFML-3.1.0/include";
+				LD_RUNPATH_SEARCH_PATHS = "$(PROJECT_DIR)/../SFML-3.1.0/lib";
+				LIBRARY_SEARCH_PATHS = "$(PROJECT_DIR)/../SFML-3.1.0/lib";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5ACF71F02FB2C95B00D81116 /* Build configuration list for PBXProject "flappy_bird" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5ACF71FA2FB2C95B00D81116 /* Debug */,
+				5ACF71FB2FB2C95B00D81116 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5ACF71FC2FB2C95B00D81116 /* Build configuration list for PBXNativeTarget "flappy_bird" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5ACF71FD2FB2C95B00D81116 /* Debug */,
+				5ACF71FE2FB2C95B00D81116 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5ACF71ED2FB2C95B00D81116 /* Project object */;
+}
